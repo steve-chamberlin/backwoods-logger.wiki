@@ -8,7 +8,7 @@ You can build the Backwoods Logger yourself, if you know a little about electron
   1. **Buy the required parts.** The total cost should be around $30 to $40, depending on which version of the Logger you're building. See the official [part list](Part-List) for the required parts for each version of the Logger.
   1. **Add the components to the board, one section at a time:**
     * Power components first. Verify that you get 3V before proceeding.
-    * Microcontroller and ISP header. Verify that you can connect to the ATmega microcontroller using your programming software, and load the Backwoods Logger software onto the device. See the [programming guide](Programmers-Guide) for more details.
+    * Microcontroller and ISP header. Verify that you can connect to the ATmega microcontroller using your programming software, and load the Backwoods Logger software onto the device. See the [programming guide](Programmer's-Guide) for more details.
     * Display screen. Verify that you see text and graphics when power is applied.
     * BMP085 sensor, buzzer, and other remaining components.
 
