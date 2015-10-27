@@ -1,6 +1,5 @@
 ![](http://www.bigmessowires.com/lm_triptime_150.jpg) 
 ![](http://www.bigmessowires.com/lm_graph_150.jpg) 
-![](http://www.bigmessowires.com/logger_langley5_150.jpg)
 ![](http://www.bigmessowires.com/logger_menu_150.jpg)
 ![](http://www.bigmessowires.com/logger_graph_150.jpg)
 
