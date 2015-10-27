@@ -1,4 +1,4 @@
-![http://www.bigmessowires.com/logger_breakdown.jpg](http://www.bigmessowires.com/logger_breakdown.jpg)
+![disassembled Logger Classic](http://www.bigmessowires.com/logger_breakdown.jpg)
 
 # Introduction #
 
@@ -13,12 +13,12 @@ You can build the Backwoods Logger yourself, if you know a little about electron
     * BMP085 sensor, buzzer, and other remaining components.
 
 # Logger Classic #
-![http://www.bigmessowires.com/logger_graph_150.jpg](http://www.bigmessowires.com/logger_graph_150.jpg)
+![](http://www.bigmessowires.com/logger_graph_150.jpg)
 
 The BMP085 breakout board comes without the header pins attached, so you must solder your own header to it. Solder male header to the **same** side as the BMP085 chip. When you later mount the breakout board onto the socket on the main board, it should be upside down, with the BMP085 on the underside, hidden from view.
 
 # Logger Mini #
-![http://www.bigmessowires.com/lm_triptime_150.jpg](http://www.bigmessowires.com/lm_triptime_150.jpg)
+![](http://www.bigmessowires.com/lm_triptime_150.jpg)
 
 Don't solder the battery holder into place until everything else is built and tested. Use alligator clips or pieces of temporary wire to power the board before the battery holder is in place. Once the battery holder is in, it becomes very difficult to probe or fix solder joints for the adjacent components.
 
