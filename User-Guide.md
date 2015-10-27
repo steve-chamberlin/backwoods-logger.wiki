@@ -21,7 +21,7 @@ The Logger is an open hardware project, based upon a Bosch BMP085 temperature / 
   * Battery voltage indicator
   * Sound on/off control
   * 3 to 6 month battery life, depending on usage
-  * Download graph data to your PC using the optional [BLsync](BLsync.md) adapter
+  * Download graph data to your PC using the optional [BLsync](BLsync) adapter
 
 # Power #
 The Backwoods Logger is an always-on device, recording a new data measurement every minute. There is no on-off switch. The device sleeps between each sample to conserve power, and battery life is 3 to 6 months.
